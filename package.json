@@ -41,18 +41,18 @@
     "@semantic-release/exec": "^7.1.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.13.3",
-    "@vercel/ncc": "^0.45.0",
-    "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
-    "eslint-plugin-jest": "^29.17.2",
+    "@vercel/ncc": "^0.45.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-jest": "^29.18.15",
     "eslint-plugin-prettier": "^5.5.7",
     "husky": "^9.1.7",
     "jest": "^30.5.1",
     "js-yaml": "^4.1.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "semantic-release": "^25.0.9",
-    "ts-jest": "^29.4.12",
+    "ts-jest": "^29.4.16",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.79.0"
   }
 }
