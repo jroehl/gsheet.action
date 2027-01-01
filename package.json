@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.1",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.13.3",
     "@vercel/ncc": "^0.45.1",
