@@ -49,6 +49,10 @@ Because merges here are squashed, `semantic-release` only ever reads the squash 
 the branch's commits. The subject is the release decision - a branch carrying a `fix:` merged
 under a `chore:` subject releases nothing, which is what happened on #619 and was correct there.
 
+Dependabot's `chore(deps)` merges therefore never reach `@v3` users, although they change the
+committed bundle. When such an update should ship, merge the next change under `fix(deps):`,
+which cuts a patch carrying everything merged since the last release.
+
 ## Status (2026-09-09)
 
 `v3.0.0` is released. `master`, `release`, the `v3` alias and the `v3.0.0` tag all point at the
